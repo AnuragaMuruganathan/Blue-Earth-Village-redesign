@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+.env
+# Full-resolution originals (re-download with `npm run fetch-assets`)
+assets/original
+# The UI/UX audit report and its screenshots (local only)
+audit

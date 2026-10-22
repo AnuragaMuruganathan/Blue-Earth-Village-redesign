@@ -1,0 +1,9 @@
+# Files the Vercel CLI should not upload.
+# Full-resolution downloads and the pre-optimisation backups (re-create with `npm run fetch-assets`).
+assets/original
+.next
+node_modules
+*.tsbuildinfo
+.env*.local
+# The UI/UX audit report and its screenshots (local only)
+audit
