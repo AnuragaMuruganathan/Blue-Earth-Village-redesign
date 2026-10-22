@@ -9,3 +9,7 @@ next-env.d.ts
 assets/original
 # The UI/UX audit report and its screenshots (local only)
 audit
+
+.vercel
+.env*
+!.env.example
